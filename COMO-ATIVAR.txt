@@ -1,0 +1,7 @@
+SUPABASE
+1. Crie o projeto no supabase.com e rode supabase/schema.sql no SQL Editor.
+2. Na Vercel, crie SUPABASE_URL e SUPABASE_SERVICE_KEY (chave secreta, nunca no site) e faça novo deploy.
+
+PUBLICAR: use um branch novo, nunca o main. Os dados do GitHub aqui são uma cópia de hoje.
+A pasta data/ não vai neste ZIP: guarde a sua.
+Etapa 2: rode no Supabase só o trecho "Etapa 2" do schema.sql (se já rodou o resto). Crie GEMINI_API_KEY e CRON_SECRET na Vercel.

@@ -1,0 +1,9 @@
+#comentarios{max-width:760px;margin:40px auto;padding:0 16px;font-family:inherit}
+#comentarios form{display:grid;gap:8px;margin:12px 0}
+#comentarios input,#comentarios textarea,#comentarios select{font:inherit;padding:8px;border:1px solid #bbb;border-radius:4px}
+#comentarios button{font:inherit;cursor:pointer;padding:5px 12px;margin:0 6px 0 0;border:1px solid var(--cor-nav,#d1b725);border-radius:4px;background:none}
+#comentarios button.meu,#comentarios form button{background:var(--cor-nav,#d1b725);color:#fff;justify-self:start}
+#comentarios article{border-top:1px solid #ddd;padding:12px 0}
+#comentarios article article{margin-left:24px}
+#comentarios header{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+#comentarios p{white-space:pre-line;overflow-wrap:anywhere}

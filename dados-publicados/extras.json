@@ -1,0 +1,280 @@
+{
+  "tecnicos": [
+    {
+      "nome": "Andrey Malakovitch Djangovsky",
+      "foto": "/uploads/202-2022264-usuario-annimo-usuario-annim-d3410a56.png",
+      "nacionalidade": "Rússia",
+      "selecao": "Hungria",
+      "copas": "4",
+      "outrasCopas": "",
+      "obs": "Chegou a 6 finais de copa do mundo"
+    },
+    {
+      "nome": "Fedo Scafaldi",
+      "foto": "/uploads/202-2022264-usuario-annimo-usuario-annim-1b4a46a1.png",
+      "nacionalidade": "Itália",
+      "selecao": "Macedônia do Norte",
+      "copas": "2",
+      "outrasCopas": "Super copa de natal",
+      "obs": "Chegou a 2 finais de copa do mundo"
+    }
+  ],
+  "jogadores": [
+    {
+      "nome": "Johnny Schorros",
+      "foto": "/Estatisticas/imagesProfile/johnnyProfile.png",
+      "selecao": "Paquistão, Palestina, Vietnã, Madagascar, Macedônia do Norte",
+      "gols": "168",
+      "assistencias": "6",
+      "idade": "18",
+      "copas": "2",
+      "outrasCopas": "Super Copa de Natal",
+      "puskas": "1",
+      "artilheiro": "2",
+      "bolas": ""
+    },
+    {
+      "nome": "Cláudio Goodbarras",
+      "foto": "/Estatisticas/imagesProfile/claudioProfile.png",
+      "selecao": "San Marino, Gibraltar, Lituânia",
+      "gols": "32",
+      "assistencias": "7",
+      "idade": "18",
+      "copas": "1",
+      "outrasCopas": "",
+      "puskas": "",
+      "artilheiro": "",
+      "bolas": ""
+    },
+    {
+      "nome": "Everto Camargo",
+      "foto": "/uploads/everto-camargo-31ad0403.png",
+      "selecao": "Palestina, Omã, Hungria",
+      "gols": "46",
+      "assistencias": "15",
+      "idade": "18",
+      "copas": "2",
+      "outrasCopas": "",
+      "puskas": "",
+      "artilheiro": "1",
+      "bolas": ""
+    },
+    {
+      "nome": "E. Camargo Masked",
+      "foto": "/uploads/e-camargo-masked-f1668c0e.png",
+      "selecao": "Vietnã, Madagascar, Macedônia do Norte",
+      "gols": "9",
+      "assistencias": "17",
+      "idade": "18",
+      "copas": "1",
+      "outrasCopas": "",
+      "puskas": "",
+      "artilheiro": "",
+      "bolas": ""
+    },
+    {
+      "nome": "Esqueleto de Barras",
+      "foto": "/uploads/esqueletodebarras-59e80a57.png",
+      "selecao": "Gibraltar, Camboja, Guatemala, Omã, Lituânia, Hungria",
+      "gols": "169",
+      "assistencias": "21",
+      "idade": "18",
+      "copas": "4",
+      "outrasCopas": "",
+      "puskas": "",
+      "artilheiro": "7",
+      "bolas": ""
+    },
+    {
+      "nome": "Joseph Schorros",
+      "foto": "/uploads/joseph-schorros-88cc240e.png",
+      "selecao": "Guatemala",
+      "gols": "4",
+      "assistencias": "20"
+    },
+    {
+      "nome": "Hans Schorros",
+      "foto": "/uploads/hans-7876a7a4.jpg",
+      "selecao": "Paquistão, Palestina, Guatemala",
+      "gols": "8",
+      "assistencias": "10"
+    }
+  ],
+  "trofeus": [
+    {
+      "nome": "Super Copa de Natal 2026",
+      "foto": "/uploads/trofeu-natalino-no-estadio-1-37fe02e9.png",
+      "vencedor": "Fedo Scafaldi",
+      "obs": "Macedônia do Norte campeã"
+    }
+  ],
+  "momentos": [
+    {
+      "foto": "/uploads/2-7d57e0e2.jpg",
+      "nome": "Placar final da 3º rodada da Super Copa de Natal"
+    },
+    {
+      "foto": "/uploads/3-0ed0b613.jpg",
+      "nome": "Lituânia campeã do mundo"
+    },
+    {
+      "foto": "/uploads/4-5e2d3be7.jpg",
+      "nome": "Vientã campeão da copa do mundo"
+    },
+    {
+      "foto": "/uploads/5-2d6506fe.jpg",
+      "nome": "Guatemala campeã do mundo"
+    },
+    {
+      "foto": "/uploads/6-a77b51dd.jpg",
+      "nome": "Grande amizade de Esqueleto e Joseph"
+    },
+    {
+      "foto": "/uploads/whatsapp-image-2026-12-26-at-22-51-12-fa98cfd1.jpg",
+      "nome": ""
+    }
+  ],
+  "ranking": [],
+  "edicoes": [
+    {
+      "foto": "/uploads/espanha-b98ab32c.svg",
+      "nome": "Copa 1",
+      "campea": "Espanha",
+      "vice": "França",
+      "placar": "2x1",
+      "artilheiro": "",
+      "craque": "",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/espanha-e9400b05.svg",
+      "nome": "Copa 2",
+      "campea": "Esapanha",
+      "vice": "Holanda",
+      "placar": "3x1",
+      "artilheiro": "",
+      "craque": "",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/inglaterra-7e7ae497.webp",
+      "nome": "Copa 3",
+      "campea": "Inglaterra",
+      "vice": "Turquia",
+      "placar": "1x0",
+      "artilheiro": "",
+      "craque": "",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/brasil-c043483c.webp",
+      "nome": "Copa 4",
+      "campea": "Brasil",
+      "vice": "Camboja",
+      "placar": "5x4",
+      "artilheiro": "",
+      "craque": "",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-guatemala-svg-13d7b6de.webp",
+      "nome": "Copa 5",
+      "campea": "Guatemala",
+      "vice": "Inglaterra",
+      "placar": "4x2",
+      "artilheiro": "",
+      "craque": "Esqueleto de Barras",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-palestine-svg-fa081607.webp",
+      "nome": "Copa 6",
+      "campea": "Palestina",
+      "vice": "Guatemala",
+      "placar": "4x3",
+      "artilheiro": "",
+      "craque": "Johnny Schorros",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-guatemala-svg-24d1bc75.webp",
+      "nome": "Copa 7",
+      "campea": "Guatemala",
+      "vice": "Argentina",
+      "placar": "4x1",
+      "artilheiro": "Esqueleto de Barras",
+      "craque": "Esqueleto de Barras",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-vietnam-svg-2be5e21d.webp",
+      "nome": "Copa 8",
+      "campea": "Vietnã",
+      "vice": "Senegal",
+      "placar": "4x0",
+      "artilheiro": "Esqueleto de Barras",
+      "craque": "Esqueleto de Barras",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-lithuania-svg-0412ed85.webp",
+      "nome": "Copa 8",
+      "campea": "Lituânia",
+      "vice": "Espanha",
+      "placar": "4x0",
+      "artilheiro": "Esqueleto de Barras",
+      "craque": "Esqueleto de Barras",
+      "historia": ""
+    },
+    {
+      "foto": "/uploads/flag-of-hungary-b8f27ce3.svg",
+      "nome": "Copa 9",
+      "campea": "Hungria",
+      "vice": "Espanha",
+      "placar": "3x3 (vencido nos penaltis pela Hungria)",
+      "artilheiro": "Esqueleto de Barras",
+      "craque": "Everto Camargo",
+      "historia": "Sinais claros de decadência de Esqueleto de Barras.\nEverto Camargo tomando a posição de CA.\nMacedônia do Norte perde nos 16-avos para a Espanha"
+    }
+  ],
+  "confrontos": [
+    {
+      "tecnico1": "Andrey Malakovitch Djangovsky",
+      "gols1": "6",
+      "gols2": "13",
+      "tecnico2": "Fedo Scafaldi",
+      "nome": "Super Copa de Natal: 1 RODADA"
+    },
+    {
+      "tecnico1": "Andrey Malakovitch Djangovsky",
+      "gols1": "11",
+      "gols2": "9",
+      "tecnico2": "Fedo Scafaldi",
+      "nome": "Super Copa de Natal: 2 RODADA"
+    },
+    {
+      "tecnico1": "Andrey Malakovitch Djangovsky",
+      "gols1": "11",
+      "gols2": "12",
+      "tecnico2": "Fedo Scafaldi",
+      "nome": "Super Copa de Natal: 3 RODADA"
+    }
+  ],
+  "recordes": [
+    {
+      "nome": "Maior placar do universo 3",
+      "valor": "12 x 2: Omã venceu do Catar",
+      "quem": "Andrey M. D."
+    },
+    {
+      "nome": "Maior quantidade de gols em copas do mundo",
+      "valor": "9 gols contra o catar",
+      "quem": "Esqueleto de Barras"
+    },
+    {
+      "nome": "Maior quantidade de gols em um jogo sem ser copa do mundo",
+      "valor": "11 gols contra o adversário",
+      "quem": "Johnny Schorros"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notícias da IA</title>
+<style>body{font:16px system-ui;max-width:700px;margin:auto;padding:16px}input,textarea{width:100%;box-sizing:border-box;font:inherit;margin:4px 0;padding:6px}textarea{height:180px}button{padding:6px 12px;margin-right:6px}article{border-top:1px solid #ccc;padding:12px 0}</style>
+<a href="/admin/">Voltar</a><h1>Notícias da IA</h1><button id="g">Gerar agora</button><p id="m" role="status"></p><div id="l"></div>
+<script>
+let csrf;const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
+async function api(m,u,b){const r=await fetch(u,{method:m,cache:'no-store',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf||''},body:b&&JSON.stringify(b)});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.erro||'Falha');return j}
+const tentar=f=>async()=>{try{$('m').textContent='Aguarde…';$('m').textContent=await f()||''}catch(e){$('m').textContent=e.message}};
+async function carregar(){$('l').replaceChildren(...(await api('GET','/api/admin/ia')).map(n=>{const a=el('article'),t=el('input'),s=el('input'),p=el('textarea'),ok=el('button','Salvar'),x=el('button','Remover');t.value=n.titulo;s.value=n.subtitulo;p.value=n.paragrafos.join('\n\n');
+ok.onclick=tentar(async()=>{await api('PUT','/api/admin/ia/'+n.id,{titulo:t.value,subtitulo:s.value,texto:p.value});return 'Salvo.'});
+x.onclick=tentar(async()=>{if(!confirm('Remover esta notícia?'))return;await api('DELETE','/api/admin/ia/'+n.id);await carregar();return 'Removida.'});
+a.append(el('small',n.data),t,s,p,ok,x);return a}))}
+$('g').onclick=tentar(async()=>{const r=await api('POST','/api/admin/ia');await carregar();return r.jaExiste?'As 2 notícias de hoje já foram geradas.':'Notícia publicada.'});
+tentar(async()=>{const s=await api('GET','/api/admin/status');if(!s.logado)return 'Entre no painel primeiro.';csrf=s.csrf;await carregar()})();
+</script></html>
